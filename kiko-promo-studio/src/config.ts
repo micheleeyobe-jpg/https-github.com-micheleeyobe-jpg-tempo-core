@@ -17,9 +17,9 @@ export const brand = {
   name: 'Kiko Portfolio',
   site: 'kiko-portfolio.com',
   /** Path to the official logo (svg/png). Empty = typographic placeholder wordmark. */
-  logoSrc: '' as string,
+  logoSrc: '/assets/brand/kiko-logo.png' as string,
   /** WhatsApp ordering number, shown on the final scene, e.g. '+256 700 000 000'. Empty = button only. */
-  whatsappNumber: '' as string,
+  whatsappNumber: '0747 959 777' as string,
   ctaLabel: 'Order on WhatsApp',
 }
 

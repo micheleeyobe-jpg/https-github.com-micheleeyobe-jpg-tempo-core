@@ -18,8 +18,8 @@ export function Scene06Cta({ ctx }: { ctx: SceneCtx }) {
     }}>
       <Headline lines={['YOUR DIGITAL', 'BUSINESS CARD', 'STARTS HERE.']} gold={[2]} small />
       <div className="col" style={{ top: 640 }}>
-        <div className="logo-wrap" style={{ paddingLeft: '0.1em' }}><Logo size={84} /></div>
-        <div className="rule" style={{ margin: '44px 0 36px' }} />
+        <div className="logo-wrap" style={{ display: 'grid', placeItems: 'center' }}><Logo size={340} /></div>
+        <div className="rule" style={{ margin: '24px 0 36px' }} />
         <div className="url" style={{ fontSize: 40, fontWeight: 800, letterSpacing: '0.01em' }}>{brand.site}</div>
         <div style={{ position: 'relative', marginTop: 56 }}>
           <div className="pulse" style={{ position: 'absolute', inset: 0, borderRadius: 100, border: '2px solid var(--champagne)' }} />

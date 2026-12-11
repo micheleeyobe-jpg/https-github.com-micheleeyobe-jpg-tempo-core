@@ -20,7 +20,7 @@ Date: 2026-12-11. Checked with Playwright 1.x / Chromium against the dev server 
 
 ## Honest limits
 * **Editorial choices were reviewed by me on contact sheets and screenshots only.** Please watch a full recording once before publishing.
-* **Logo is a placeholder wordmark** and **no WhatsApp number is shown**: neither was supplied. Set them in `src/config.ts`.
+* The supplied logo is used in Scenes 2 and 6 and the WhatsApp number `0747 959 777` is shown in Scene 6 (QA re-run: 134 of 134 pass). The number is shown as given, without a country code: add one (e.g. `+256 …`) in `src/config.ts` if viewers outside Uganda will order.
 * The "Gallery", "Services and projects", "Location" and "Direct contact" shots are what the Crown Studio card visibly contains. "QR and NFC sharing (where supported)" and the Scene 4 feature list come from your brief; no footage of QR/NFC was supplied, so it is text only.
 * The contact shot shows the studio's own public phone and email as they appear on its card. Blur or drop `contact.jpg` if the studio has not approved that.
 * Playwright's own recording is ~25 fps; use the real-browser capture (README, Option B) for the master.

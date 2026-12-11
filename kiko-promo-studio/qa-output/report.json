@@ -86,7 +86,7 @@
     {
       "name": "[left] scene 3 video decoded + playing",
       "ok": true,
-      "detail": "gallery.mp4 720px t=2.3"
+      "detail": "gallery.mp4 720px t=2.2"
     },
     {
       "name": "[left] scene 4 headline text",
@@ -521,7 +521,7 @@
     {
       "name": "gallery video advances once its shot has landed",
       "ok": true,
-      "detail": "t=2.01"
+      "detail": "t=2.00"
     },
     {
       "name": "video freezes on pause",
@@ -536,7 +536,7 @@
     {
       "name": "video loops inside its cut instead of running out",
       "ok": true,
-      "detail": "t=0.61"
+      "detail": "t=0.51"
     },
     {
       "name": "all studio stills decoded",
