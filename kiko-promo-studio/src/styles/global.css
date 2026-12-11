@@ -137,10 +137,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* centre composition: the supporting column is scaled down and tucked to the right edge so the presenter can own the middle */
 .layout-center .col { left: auto; right: 40px; width: 450px; transform: scale(0.78); transform-origin: top right; }
 
-/* Scene 03 editorial frames: cropped footage, no device chrome */
-.shot { position: absolute; left: 0; width: 100%; border-radius: 18px; overflow: hidden; border: 1.5px solid rgba(236, 217, 170, 0.75);
-  box-shadow: 0 40px 90px -20px rgba(0, 0, 0, 0.9), 0 0 70px -25px rgba(193, 154, 75, 0.45); background: #f4ede0; will-change: clip-path, transform; }
-.shot img, .shot video { display: block; width: 100%; height: 100%; object-fit: cover; }
-.shot.arch-top { border-radius: 225px 225px 18px 18px; }
-.cap-stack { position: absolute; left: 0; width: 100%; }
-.cap-stack .caption { position: absolute; left: 0; top: 0; opacity: 0; }
+/* Scene 03: the studio's real recording, framed (no device chrome) */
+.panel { position: relative; width: 100%; border-radius: 30px; overflow: hidden; border: 1.5px solid rgba(236, 217, 170, 0.75); background: #f4ede0;
+  box-shadow: 0 50px 100px -20px rgba(0, 0, 0, 0.9), 0 0 80px -25px rgba(193, 154, 75, 0.5); }
+.panel video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.panel .glass { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg, rgba(255,255,255,0.10), transparent 30%); }
+.rail { position: absolute; width: 3px; border-radius: 3px; background: rgba(236, 217, 170, 0.2); }
+.rail i { position: absolute; left: 0; top: 0; width: 100%; background: var(--gold-metal); border-radius: 3px; }

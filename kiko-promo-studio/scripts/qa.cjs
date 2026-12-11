@@ -23,7 +23,8 @@ async function newPage(browser, viewport, url, errors) {
   const page = await ctx.newPage()
   page.on('console', (m) => m.type() === 'error' && errors.push(`console: ${m.text()}`))
   page.on('pageerror', (e) => errors.push(`pageerror: ${e}`))
-  page.on('requestfailed', (r) => errors.push(`requestfailed: ${r.url()}`))
+  // A media download the browser cancels because its <video> unmounted or the page closed is normal (net::ERR_ABORTED); anything else is a real failure.
+  page.on('requestfailed', (r) => { const e = r.failure()?.errorText || ''; if (!(e.includes('ERR_ABORTED') && /\.(mp4|webm)$/.test(r.url()))) errors.push(`requestfailed: ${r.url()} ${e}`) })
   page.on('response', (r) => r.status() >= 400 && errors.push(`http ${r.status()}: ${r.url()}`))
   await page.goto(url)
   return page
@@ -79,28 +80,32 @@ const geometry = () => {
     await page.context().close()
   }
 
-  // 2. Video sync: gallery footage starts with its shot, follows pause/resume, loops inside its cut
+  // 2. Video sync: the studio walk-through starts with its frame, follows pause/resume, drives captions, holds its last frame
   {
     const errors = []
     const page = await newPage(browser, { width: 1080, height: 1920 }, `${BASE}/?record=1&autoplay=0&scene=3`, errors)
     await page.waitForFunction(() => window.__kikoReady === true)
-    const vt = () => page.evaluate(() => document.querySelector('.s-gallery video').currentTime)
-    await page.evaluate(() => window.__kiko.play()); await sleep(2500)
-    check('gallery video held back until its shot enters', (await vt()) < 0.05, `t=${(await vt()).toFixed(2)} at scene 2.5s`)
-    await sleep(3500)
+    const vt = () => page.evaluate(() => document.querySelector('.panel video').currentTime)
+    const cap = () => page.evaluate(() => document.querySelector('.caption .cap-text')?.textContent)
+    await page.evaluate(() => window.__kiko.play()); await sleep(1000)
+    check('walk-through held at start until the frame has arrived', (await vt()) < 0.05, `t=${(await vt()).toFixed(2)} at scene 1.0s`)
+    await sleep(4500)
     const t1 = await vt()
-    check('gallery video advances once its shot has landed', t1 > 1, `t=${t1.toFixed(2)}`)
+    check('walk-through advances once the frame has landed', t1 > 2, `t=${t1.toFixed(2)}`)
+    check('caption follows the footage (profile/social at start)', ['Professional profile', 'Social media'].includes(await cap()), await cap())
     await page.evaluate(() => window.__kiko.pause()); await sleep(600)
     const a = await vt(); await sleep(1000); const b = await vt()
     check('video freezes on pause', Math.abs(b - a) < 0.05, `${a.toFixed(2)} → ${b.toFixed(2)}`)
     await page.evaluate(() => window.__kiko.play()); await sleep(1000)
     const c = await vt()
     check('video resumes on play', c > b + 0.5, `${b.toFixed(2)} → ${c.toFixed(2)}`)
-    await page.evaluate(() => { document.querySelector('.s-gallery video').currentTime = 13.7 }); await sleep(900)
+    for (const [t, want] of [[20, 'Photography gallery'], [32, 'Contact details'], [37, 'Location']]) {
+      await page.evaluate((x) => { document.querySelector('.panel video').currentTime = x }, t); await sleep(500)
+      check(`caption at footage ${t}s`, (await cap()) === want, await cap())
+    }
+    await page.evaluate(() => { document.querySelector('.panel video').currentTime = 39.2 }); await sleep(900)
     const w = await vt()
-    check('video loops inside its cut instead of running out', w < 5, `t=${w.toFixed(2)}`)
-    const img = await page.evaluate(() => [...document.querySelectorAll('.shot img')].map((i) => i.complete && i.naturalWidth > 0))
-    check('all studio stills decoded', img.length === 5 && img.every(Boolean), `${img.length} images`)
+    check('walk-through holds its last frame (no restart at the end)', w > 39 && (await cap()) === 'Location', `t=${w.toFixed(2)}`)
     await page.context().close()
   }
 
@@ -120,7 +125,7 @@ const geometry = () => {
     await page.click('[data-testid=preview]'); check('preview guides toggle', (await page.locator('.guide').count()) === 0)
     await page.click('[data-testid=preview]'); check('preview guides on', (await page.locator('.guide').count()) === 1)
     await page.fill('[data-testid=dur-2]', '12'); await page.click('[data-testid=scene-2]')
-    check('adjustable scene duration', (await page.textContent('.durations')).includes('Total 73s'), (await page.textContent('.durations')).match(/Total \d+s/)?.[0])
+    check('adjustable scene duration', (await page.textContent('.durations')).includes('Total 98s'), (await page.textContent('.durations')).match(/Total \d+s/)?.[0])
     await page.reload(); await page.waitForFunction(() => window.__kikoReady === true)
     check('duration persists after reload', (await page.inputValue('[data-testid=dur-2]')) === '12')
     await page.click('.durations .btn')

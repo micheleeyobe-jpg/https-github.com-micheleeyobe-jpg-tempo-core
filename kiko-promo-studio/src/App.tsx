@@ -3,7 +3,7 @@ import type gsap from 'gsap'
 import { Background } from './components/Background'
 import { Controls } from './components/Controls'
 import { Guide } from './components/Guide'
-import { gallery, stills, stillUrl, defaultScenes, type Layout, type SceneDef } from './config'
+import { walkthrough, defaultScenes, type Layout, type SceneDef } from './config'
 import { videoUrl } from './components/SyncVideo'
 import type { SceneCtx } from './player/types'
 import { Scene01Problem } from './scenes/Scene01Problem'
@@ -92,7 +92,7 @@ export default function App() {
     window.__kiko = { play: () => setPlaying(true), pause: () => setPlaying(false), go, restart }
     Promise.all([
       document.fonts.ready,
-      ...[videoUrl(gallery.name), ...stills.map(stillUrl)].map((u) => fetch(u).then((r) => { if (!r.ok) throw new Error(`Missing asset ${u}`); return r.blob() })),
+      ...[videoUrl(walkthrough.name)].map((u) => fetch(u).then((r) => { if (!r.ok) throw new Error(`Missing asset ${u}`); return r.blob() })),
     ]).then(() => { window.__kikoReady = true }).catch((e) => { console.error(e); window.__kikoReady = false })
   }, [go, restart])
 

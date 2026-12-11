@@ -1,6 +1,6 @@
 {
   "base": "http://localhost:5173",
-  "total": 134,
+  "total": 137,
   "failed": 0,
   "results": [
     {
@@ -76,7 +76,7 @@
     {
       "name": "[left] scene 3 headline clear of content",
       "ok": true,
-      "detail": "headline ends 502, content starts 600"
+      "detail": "headline ends 502, content starts 590"
     },
     {
       "name": "[left] scene 3 headline within safe width",
@@ -86,7 +86,7 @@
     {
       "name": "[left] scene 3 video decoded + playing",
       "ok": true,
-      "detail": "gallery.mp4 720px t=2.2"
+      "detail": "walkthrough.mp4 590px t=4.7"
     },
     {
       "name": "[left] scene 4 headline text",
@@ -141,7 +141,7 @@
     {
       "name": "[left] scene 5 video decoded + playing",
       "ok": true,
-      "detail": "gallery.mp4 720px t=7.0"
+      "detail": "walkthrough.mp4 590px t=18.3"
     },
     {
       "name": "[left] scene 6 headline text",
@@ -246,7 +246,7 @@
     {
       "name": "[right] scene 3 headline clear of content",
       "ok": true,
-      "detail": "headline ends 502, content starts 600"
+      "detail": "headline ends 502, content starts 590"
     },
     {
       "name": "[right] scene 3 headline within safe width",
@@ -256,7 +256,7 @@
     {
       "name": "[right] scene 3 video decoded + playing",
       "ok": true,
-      "detail": "gallery.mp4 720px t=2.3"
+      "detail": "walkthrough.mp4 590px t=4.7"
     },
     {
       "name": "[right] scene 4 headline text",
@@ -311,7 +311,7 @@
     {
       "name": "[right] scene 5 video decoded + playing",
       "ok": true,
-      "detail": "gallery.mp4 720px t=7.0"
+      "detail": "walkthrough.mp4 590px t=18.4"
     },
     {
       "name": "[right] scene 6 headline text",
@@ -416,7 +416,7 @@
     {
       "name": "[center] scene 3 headline clear of content",
       "ok": true,
-      "detail": "headline ends 502, content starts 600"
+      "detail": "headline ends 502, content starts 590"
     },
     {
       "name": "[center] scene 3 headline within safe width",
@@ -426,7 +426,7 @@
     {
       "name": "[center] scene 3 video decoded + playing",
       "ok": true,
-      "detail": "gallery.mp4 720px t=2.2"
+      "detail": "walkthrough.mp4 590px t=4.7"
     },
     {
       "name": "[center] scene 4 headline text",
@@ -481,7 +481,7 @@
     {
       "name": "[center] scene 5 video decoded + playing",
       "ok": true,
-      "detail": "gallery.mp4 720px t=7.0"
+      "detail": "walkthrough.mp4 590px t=18.4"
     },
     {
       "name": "[center] scene 6 headline text",
@@ -514,34 +514,49 @@
       "detail": ""
     },
     {
-      "name": "gallery video held back until its shot enters",
+      "name": "walk-through held at start until the frame has arrived",
       "ok": true,
-      "detail": "t=0.00 at scene 2.5s"
+      "detail": "t=0.00 at scene 1.0s"
     },
     {
-      "name": "gallery video advances once its shot has landed",
+      "name": "walk-through advances once the frame has landed",
       "ok": true,
-      "detail": "t=2.00"
+      "detail": "t=3.91"
+    },
+    {
+      "name": "caption follows the footage (profile/social at start)",
+      "ok": true,
+      "detail": "Social media"
     },
     {
       "name": "video freezes on pause",
       "ok": true,
-      "detail": "2.01 → 2.01"
+      "detail": "3.91 → 3.91"
     },
     {
       "name": "video resumes on play",
       "ok": true,
-      "detail": "2.01 → 3.01"
+      "detail": "3.91 → 4.91"
     },
     {
-      "name": "video loops inside its cut instead of running out",
+      "name": "caption at footage 20s",
       "ok": true,
-      "detail": "t=0.51"
+      "detail": "Photography gallery"
     },
     {
-      "name": "all studio stills decoded",
+      "name": "caption at footage 32s",
       "ok": true,
-      "detail": "5 images"
+      "detail": "Contact details"
+    },
+    {
+      "name": "caption at footage 37s",
+      "ok": true,
+      "detail": "Location"
+    },
+    {
+      "name": "walk-through holds its last frame (no restart at the end)",
+      "ok": true,
+      "detail": "t=39.32"
     },
     {
       "name": "pause button",
@@ -601,7 +616,7 @@
     {
       "name": "adjustable scene duration",
       "ok": true,
-      "detail": "Total 73s"
+      "detail": "Total 98s"
     },
     {
       "name": "duration persists after reload",

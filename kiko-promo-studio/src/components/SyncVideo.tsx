@@ -25,7 +25,7 @@ export function SyncVideo({ asset, playing, active = true, onTime }: { asset: Vi
     const seekStart = () => { v.currentTime = asset.start }
     v.addEventListener('loadedmetadata', seekStart)
     const tick = () => {
-      if (v.currentTime >= asset.end - 0.05) v.currentTime = asset.start
+      if (v.currentTime >= asset.end - 0.05) { if (asset.hold) { if (!v.paused) v.pause() } else v.currentTime = asset.start }
       onTimeRef.current?.(v.currentTime)
       raf = requestAnimationFrame(tick)
     }
