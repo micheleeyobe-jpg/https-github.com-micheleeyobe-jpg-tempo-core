@@ -1,0 +1,30 @@
+{
+  "name": "kiko-promo-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host --port 4173",
+    "qa": "node scripts/qa.cjs",
+    "record": "node scripts/record.cjs",
+    "cut": "bash scripts/cut-footage.sh"
+  },
+  "dependencies": {
+    "@fontsource-variable/bodoni-moda": "^5.2.0",
+    "@fontsource-variable/manrope": "^5.2.0",
+    "@gsap/react": "^2.1.2",
+    "gsap": "^3.13.0",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

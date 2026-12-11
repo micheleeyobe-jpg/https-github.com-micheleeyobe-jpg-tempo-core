@@ -1,0 +1,677 @@
+{
+  "base": "http://localhost:5173",
+  "total": 134,
+  "failed": 0,
+  "results": [
+    {
+      "name": "[left] assets + fonts preloaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[left] scene 1 headline text",
+      "ok": true,
+      "detail": "YOUR BUSINESS DESERVES MORE THAN A PAPER CARD."
+    },
+    {
+      "name": "[left] scene 1 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[left] scene 1 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[left] scene 1 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 502, content starts 640"
+    },
+    {
+      "name": "[left] scene 1 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[left] scene 2 headline text",
+      "ok": true,
+      "detail": "INTRODUCING KIKO PORTFOLIO."
+    },
+    {
+      "name": "[left] scene 2 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[left] scene 2 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[left] scene 2 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 444, content starts 760"
+    },
+    {
+      "name": "[left] scene 2 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[left] scene 3 headline text",
+      "ok": true,
+      "detail": "EVERYTHING ABOUT YOUR BUSINESS. ONE LINK."
+    },
+    {
+      "name": "[left] scene 3 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[left] scene 3 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[left] scene 3 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 502, content starts 600"
+    },
+    {
+      "name": "[left] scene 3 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[left] scene 3 video decoded + playing",
+      "ok": true,
+      "detail": "gallery.mp4 720px t=2.3"
+    },
+    {
+      "name": "[left] scene 4 headline text",
+      "ok": true,
+      "detail": "ONE CARD. EVERY WAY TO CONNECT."
+    },
+    {
+      "name": "[left] scene 4 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[left] scene 4 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[left] scene 4 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 444, content starts 600"
+    },
+    {
+      "name": "[left] scene 4 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[left] scene 5 headline text",
+      "ok": true,
+      "detail": "MAKE YOUR FIRST IMPRESSION COUNT."
+    },
+    {
+      "name": "[left] scene 5 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[left] scene 5 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[left] scene 5 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 407, content starts 590"
+    },
+    {
+      "name": "[left] scene 5 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[left] scene 5 video decoded + playing",
+      "ok": true,
+      "detail": "gallery.mp4 720px t=7.0"
+    },
+    {
+      "name": "[left] scene 6 headline text",
+      "ok": true,
+      "detail": "YOUR DIGITAL BUSINESS CARD STARTS HERE."
+    },
+    {
+      "name": "[left] scene 6 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[left] scene 6 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[left] scene 6 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 407, content starts 640"
+    },
+    {
+      "name": "[left] scene 6 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[left] no console/network errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[right] assets + fonts preloaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[right] scene 1 headline text",
+      "ok": true,
+      "detail": "YOUR BUSINESS DESERVES MORE THAN A PAPER CARD."
+    },
+    {
+      "name": "[right] scene 1 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[right] scene 1 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[right] scene 1 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 502, content starts 640"
+    },
+    {
+      "name": "[right] scene 1 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[right] scene 2 headline text",
+      "ok": true,
+      "detail": "INTRODUCING KIKO PORTFOLIO."
+    },
+    {
+      "name": "[right] scene 2 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[right] scene 2 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[right] scene 2 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 444, content starts 760"
+    },
+    {
+      "name": "[right] scene 2 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[right] scene 3 headline text",
+      "ok": true,
+      "detail": "EVERYTHING ABOUT YOUR BUSINESS. ONE LINK."
+    },
+    {
+      "name": "[right] scene 3 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[right] scene 3 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[right] scene 3 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 502, content starts 600"
+    },
+    {
+      "name": "[right] scene 3 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[right] scene 3 video decoded + playing",
+      "ok": true,
+      "detail": "gallery.mp4 720px t=2.3"
+    },
+    {
+      "name": "[right] scene 4 headline text",
+      "ok": true,
+      "detail": "ONE CARD. EVERY WAY TO CONNECT."
+    },
+    {
+      "name": "[right] scene 4 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[right] scene 4 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[right] scene 4 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 444, content starts 600"
+    },
+    {
+      "name": "[right] scene 4 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[right] scene 5 headline text",
+      "ok": true,
+      "detail": "MAKE YOUR FIRST IMPRESSION COUNT."
+    },
+    {
+      "name": "[right] scene 5 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[right] scene 5 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[right] scene 5 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 407, content starts 590"
+    },
+    {
+      "name": "[right] scene 5 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[right] scene 5 video decoded + playing",
+      "ok": true,
+      "detail": "gallery.mp4 720px t=7.0"
+    },
+    {
+      "name": "[right] scene 6 headline text",
+      "ok": true,
+      "detail": "YOUR DIGITAL BUSINESS CARD STARTS HERE."
+    },
+    {
+      "name": "[right] scene 6 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[right] scene 6 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[right] scene 6 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 407, content starts 640"
+    },
+    {
+      "name": "[right] scene 6 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[right] no console/network errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[center] assets + fonts preloaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[center] scene 1 headline text",
+      "ok": true,
+      "detail": "YOUR BUSINESS DESERVES MORE THAN A PAPER CARD."
+    },
+    {
+      "name": "[center] scene 1 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[center] scene 1 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[center] scene 1 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 502, content starts 640"
+    },
+    {
+      "name": "[center] scene 1 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[center] scene 2 headline text",
+      "ok": true,
+      "detail": "INTRODUCING KIKO PORTFOLIO."
+    },
+    {
+      "name": "[center] scene 2 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[center] scene 2 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[center] scene 2 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 444, content starts 760"
+    },
+    {
+      "name": "[center] scene 2 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[center] scene 3 headline text",
+      "ok": true,
+      "detail": "EVERYTHING ABOUT YOUR BUSINESS. ONE LINK."
+    },
+    {
+      "name": "[center] scene 3 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[center] scene 3 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[center] scene 3 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 502, content starts 600"
+    },
+    {
+      "name": "[center] scene 3 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[center] scene 3 video decoded + playing",
+      "ok": true,
+      "detail": "gallery.mp4 720px t=2.2"
+    },
+    {
+      "name": "[center] scene 4 headline text",
+      "ok": true,
+      "detail": "ONE CARD. EVERY WAY TO CONNECT."
+    },
+    {
+      "name": "[center] scene 4 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[center] scene 4 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[center] scene 4 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 444, content starts 600"
+    },
+    {
+      "name": "[center] scene 4 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[center] scene 5 headline text",
+      "ok": true,
+      "detail": "MAKE YOUR FIRST IMPRESSION COUNT."
+    },
+    {
+      "name": "[center] scene 5 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[center] scene 5 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[center] scene 5 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 407, content starts 590"
+    },
+    {
+      "name": "[center] scene 5 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[center] scene 5 video decoded + playing",
+      "ok": true,
+      "detail": "gallery.mp4 720px t=7.0"
+    },
+    {
+      "name": "[center] scene 6 headline text",
+      "ok": true,
+      "detail": "YOUR DIGITAL BUSINESS CARD STARTS HERE."
+    },
+    {
+      "name": "[center] scene 6 fully visible",
+      "ok": true,
+      "detail": "opacity 1.00"
+    },
+    {
+      "name": "[center] scene 6 inside frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[center] scene 6 headline clear of content",
+      "ok": true,
+      "detail": "headline ends 407, content starts 640"
+    },
+    {
+      "name": "[center] scene 6 headline within safe width",
+      "ok": true,
+      "detail": "right edge 1020"
+    },
+    {
+      "name": "[center] no console/network errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "gallery video held back until its shot enters",
+      "ok": true,
+      "detail": "t=0.00 at scene 2.5s"
+    },
+    {
+      "name": "gallery video advances once its shot has landed",
+      "ok": true,
+      "detail": "t=2.01"
+    },
+    {
+      "name": "video freezes on pause",
+      "ok": true,
+      "detail": "2.01 → 2.01"
+    },
+    {
+      "name": "video resumes on play",
+      "ok": true,
+      "detail": "2.01 → 3.01"
+    },
+    {
+      "name": "video loops inside its cut instead of running out",
+      "ok": true,
+      "detail": "t=0.61"
+    },
+    {
+      "name": "all studio stills decoded",
+      "ok": true,
+      "detail": "5 images"
+    },
+    {
+      "name": "pause button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "play button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "next scene",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "previous scene",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scene selection",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "restart → scene 1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "composition right",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "composition center",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "composition left",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview guides toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "preview guides on",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "adjustable scene duration",
+      "ok": true,
+      "detail": "Total 73s"
+    },
+    {
+      "name": "duration persists after reload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "full-screen mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hide controls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "show controls again",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: → next",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard: space pauses",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "controls: no console/network errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "responsive 390×844: stage fits, 9:16, no scrollbars",
+      "ok": true,
+      "detail": "266×474"
+    },
+    {
+      "name": "responsive 768×1024: stage fits, 9:16, no scrollbars",
+      "ok": true,
+      "detail": "456×812"
+    },
+    {
+      "name": "responsive 1280×720: stage fits, 9:16, no scrollbars",
+      "ok": true,
+      "detail": "301×536"
+    },
+    {
+      "name": "responsive 1920×1080: stage fits, 9:16, no scrollbars",
+      "ok": true,
+      "detail": "527×938"
+    },
+    {
+      "name": "responsive 1080×1920: stage fits, 9:16, no scrollbars",
+      "ok": true,
+      "detail": "976×1736"
+    },
+    {
+      "name": "auto-advance plays scenes 1→6 in order and finishes",
+      "ok": true,
+      "detail": "seen 1,2,3,4,5,6"
+    },
+    {
+      "name": "full run: no errors",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
