@@ -26,35 +26,37 @@ export const brand = {
 }
 
 /**
- * The photography studio's own card (Crown Studio), edited by scripts/cut-footage.sh into one 39.4 s walk-through.
- * Scene 03 plays it continuously so viewers see most of the real recording.
+ * The photography studio's own card (Crown Studio): the whole raw recording, start to end, edited by
+ * scripts/cut-footage.sh into one 42.4 s walk-through. Scene 03 shows it full-screen and uncropped.
  */
-export const walkthrough: VideoAsset = { name: 'walkthrough', start: 0, end: 39.35, hold: true }
+export const walkthrough: VideoAsset = { name: 'walkthrough', start: 0, end: 42.4, hold: true }
 /** Gallery stretch of the same footage, used as the arch accent in Scene 05. */
-export const accentClip: VideoAsset = { name: 'walkthrough', start: 17, end: 23 }
+export const accentClip: VideoAsset = { name: 'walkthrough', start: 13, end: 19.5 }
 
-/** Live caption under the footage. Times are seconds of the CUT file (see cut-footage.sh). */
+/** Live caption over the footage. Times are seconds of the CUT file (see cut-footage.sh). */
 export const walkthroughCaptions = [
   { from: 0, to: 2.8, text: 'Professional profile' },
   { from: 2.8, to: 6, text: 'Social media' },
   { from: 6, to: 7.5, text: 'About the business' },
-  { from: 7.5, to: 15.9, text: 'Selected work' },
-  { from: 15.9, to: 28.57, text: 'Photography gallery' },
-  { from: 28.57, to: 30.6, text: 'Services' },
-  { from: 30.6, to: 35.1, text: 'Contact details' },
-  { from: 35.1, to: 99, text: 'Location' },
+  { from: 7.5, to: 12.75, text: 'Selected work' },
+  { from: 12.75, to: 20.35, text: 'Photography gallery' },
+  { from: 20.35, to: 21.95, text: 'Services' },
+  { from: 21.95, to: 25.55, text: 'Direct contact' },
+  { from: 25.55, to: 29.79, text: 'Location' },
+  { from: 29.79, to: 32.09, text: 'Contact details' },
+  { from: 32.09, to: 99, text: 'Save Contact' },
+]
+
+export const defaultScenes: SceneDef[] = [
+  { id: 'problem', title: 'The problem', duration: 6 },
+  { id: 'solution', title: 'The solution', duration: 5 },
+  { id: 'demo', title: 'Real business', duration: 46 },
+  { id: 'features', title: 'Features', duration: 8 },
+  { id: 'value', title: 'Customer value', duration: 5 },
+  { id: 'cta', title: 'Call to action', duration: 6 },
 ]
 
 export interface SceneDef { id: string; title: string; duration: number }
-
-export const defaultScenes: SceneDef[] = [
-  { id: 'problem', title: 'The problem', duration: 11 },
-  { id: 'solution', title: 'The solution', duration: 9 },
-  { id: 'demo', title: 'Real business', duration: 43 },
-  { id: 'features', title: 'Features', duration: 13 },
-  { id: 'value', title: 'Customer value', duration: 9 },
-  { id: 'cta', title: 'Call to action', duration: 10 },
-]
 
 /** Only features that exist in Kiko Portfolio. QR/NFC are shown "where supported". */
 export const features = [

@@ -10,12 +10,12 @@ const check = (name, ok, detail = '') => { results.push({ name, ok: !!ok, detail
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
 const SCENES = [
-  { n: 1, h: 'YOUR BUSINESS DESERVES MORE THAN A PAPER CARD.', t: 7.6 },
-  { n: 2, h: 'INTRODUCING KIKO PORTFOLIO.', t: 6.8 },
-  { n: 3, h: 'EVERYTHING ABOUT YOUR BUSINESS. ONE LINK.', t: 6 },
-  { n: 4, h: 'ONE CARD. EVERY WAY TO CONNECT.', t: 10.8 },
-  { n: 5, h: 'MAKE YOUR FIRST IMPRESSION COUNT.', t: 7.3 },
-  { n: 6, h: 'YOUR DIGITAL BUSINESS CARD STARTS HERE.', t: 6.5 },
+  { n: 1, h: 'YOUR BUSINESS DESERVES MORE THAN A PAPER CARD.', t: 4.6 },
+  { n: 2, h: 'INTRODUCING KIKO PORTFOLIO.', t: 3.6 },
+  { n: 3, h: 'EVERYTHING ABOUT YOUR BUSINESS. ONE LINK.', t: 20 },
+  { n: 4, h: 'ONE CARD. EVERY WAY TO CONNECT.', t: 6.6 },
+  { n: 5, h: 'MAKE YOUR FIRST IMPRESSION COUNT.', t: 3.6 },
+  { n: 6, h: 'YOUR DIGITAL BUSINESS CARD STARTS HERE.', t: 4.6 },
 ]
 
 async function newPage(browser, viewport, url, errors) {
@@ -85,8 +85,8 @@ const geometry = () => {
     const errors = []
     const page = await newPage(browser, { width: 1080, height: 1920 }, `${BASE}/?record=1&autoplay=0&scene=3`, errors)
     await page.waitForFunction(() => window.__kikoReady === true)
-    const vt = () => page.evaluate(() => document.querySelector('.panel video').currentTime)
-    const cap = () => page.evaluate(() => document.querySelector('.caption .cap-text')?.textContent)
+    const vt = () => page.evaluate(() => document.querySelector('.fullvid .main video').currentTime)
+    const cap = () => page.evaluate(() => document.querySelector('.cap-pill .cap-text')?.textContent)
     await page.evaluate(() => window.__kiko.play()); await sleep(1000)
     check('walk-through held at start until the frame has arrived', (await vt()) < 0.05, `t=${(await vt()).toFixed(2)} at scene 1.0s`)
     await sleep(4500)
@@ -95,17 +95,19 @@ const geometry = () => {
     check('caption follows the footage (profile/social at start)', ['Professional profile', 'Social media'].includes(await cap()), await cap())
     await page.evaluate(() => window.__kiko.pause()); await sleep(600)
     const a = await vt(); await sleep(1000); const b = await vt()
+    const fit = await page.evaluate(() => { const v = document.querySelector('.fullvid .main video'); const r = v.getBoundingClientRect(); const st = document.querySelector('[data-testid=stage]').getBoundingClientRect(); return { h: r.height / st.height, ar: r.width / r.height, nat: v.videoWidth / v.videoHeight, fit: getComputedStyle(v).objectFit } })
+    check('footage fills the full stage height, uncropped (object-fit: contain, native aspect)', fit.h > 0.99 && fit.fit === 'contain' && Math.abs(fit.ar / fit.nat - 1) < 0.01, `height ${(fit.h * 100).toFixed(0)}%, aspect ${fit.ar.toFixed(3)} vs native ${fit.nat.toFixed(3)}`)
     check('video freezes on pause', Math.abs(b - a) < 0.05, `${a.toFixed(2)} → ${b.toFixed(2)}`)
     await page.evaluate(() => window.__kiko.play()); await sleep(1000)
     const c = await vt()
     check('video resumes on play', c > b + 0.5, `${b.toFixed(2)} → ${c.toFixed(2)}`)
-    for (const [t, want] of [[20, 'Photography gallery'], [32, 'Contact details'], [37, 'Location']]) {
-      await page.evaluate((x) => { document.querySelector('.panel video').currentTime = x }, t); await sleep(500)
+    for (const [t, want] of [[18, 'Photography gallery'], [23, 'Direct contact'], [27, 'Location'], [31, 'Contact details'], [40, 'Save Contact']]) {
+      await page.evaluate((x) => { document.querySelector('.fullvid .main video').currentTime = x }, t); await sleep(500)
       check(`caption at footage ${t}s`, (await cap()) === want, await cap())
     }
-    await page.evaluate(() => { document.querySelector('.panel video').currentTime = 39.2 }); await sleep(900)
+    await page.evaluate(() => { document.querySelector('.fullvid .main video').currentTime = 42.3 }); await sleep(900)
     const w = await vt()
-    check('walk-through holds its last frame (no restart at the end)', w > 39 && (await cap()) === 'Location', `t=${w.toFixed(2)}`)
+    check('walk-through holds its last frame (no restart at the end)', w > 42 && (await cap()) === 'Save Contact', `t=${w.toFixed(2)}`)
     await page.context().close()
   }
 
@@ -125,7 +127,7 @@ const geometry = () => {
     await page.click('[data-testid=preview]'); check('preview guides toggle', (await page.locator('.guide').count()) === 0)
     await page.click('[data-testid=preview]'); check('preview guides on', (await page.locator('.guide').count()) === 1)
     await page.fill('[data-testid=dur-2]', '12'); await page.click('[data-testid=scene-2]')
-    check('adjustable scene duration', (await page.textContent('.durations')).includes('Total 98s'), (await page.textContent('.durations')).match(/Total \d+s/)?.[0])
+    check('adjustable scene duration', (await page.textContent('.durations')).includes('Total 83s'), (await page.textContent('.durations')).match(/Total \d+s/)?.[0])
     await page.reload(); await page.waitForFunction(() => window.__kikoReady === true)
     check('duration persists after reload', (await page.inputValue('[data-testid=dur-2]')) === '12')
     await page.click('.durations .btn')
